@@ -99,7 +99,7 @@ endmodule
 ## Simulation Procedure
 
 STEP 1 – Open Terminal
-Open a terminal in the experiment folder.
+Open  a terminal in the experiment folder.
 
 STEP 2 – Load Synopsys Environment
 source /synopsys/start.sh
