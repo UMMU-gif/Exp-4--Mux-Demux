@@ -141,7 +141,7 @@ The waveform should agree with the truth table.
 
 ## Expected Result
 
-The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
+The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL :
 
 •	Y = S'.A + S.B
 •	Y0 = S'.D, Y1 = S.D
